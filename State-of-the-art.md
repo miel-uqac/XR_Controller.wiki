@@ -1,6 +1,6 @@
 The project focuses on the design, use and comparison of different hoster for Meta Quest 3 controller.
 
-How i learn FreeCAD : [doc google](https://docs.google.com/document/d/1KIwtOIcRpdxFXLUhZbzCSFyI6sN8QxHwwVBDJTS_pAQ/edit?usp=sharing].
+How i learn FreeCAD : [doc google](https://docs.google.com/document/d/1KIwtOIcRpdxFXLUhZbzCSFyI6sN8QxHwwVBDJTS_pAQ/edit?usp=sharing).
 
 To do this, i list different accessory for Meta Quest 3 controller.
 
