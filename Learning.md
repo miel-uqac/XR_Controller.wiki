@@ -1,0 +1,1 @@
+How i learn FreeCAD : [doc google](https://docs.google.com/document/d/1KIwtOIcRpdxFXLUhZbzCSFyI6sN8QxHwwVBDJTS_pAQ/edit?usp=sharing).
