@@ -33,7 +33,7 @@ Une fois les bases posées, j’ai suivi un **tutoriel plus général sur Blende
 
 Enfin, j’ai exploré les **add-ons dédiés à l’impression 3D** disponibles dans Blender, notamment :
 - **[3D Print Toolbox](https://extensions.blender.org/add-ons/print3d-toolbox/)** : permet de vérifier la solidité d’un modèle, la présence de trous, les bords non-manifolds, etc.
--Un [outils](https://extensions.blender.org/add-ons/measureit/) de **mesure** pour valider les dimensions des objets avant exportation.
+- Un [outils](https://extensions.blender.org/add-ons/measureit/) de **mesure** pour valider les dimensions des objets avant exportation.
 
 Ces outils se sont révélés essentiels pour garantir que mes modèles soient imprimables sans erreurs.
 
