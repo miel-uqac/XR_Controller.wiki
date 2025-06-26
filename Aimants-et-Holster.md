@@ -70,7 +70,6 @@ Tous les tests ont été réalisés avec des **aimants ronds** en néodyme.
 <img src="https://github.com/user-attachments/assets/dfb0a514-339c-4635-ab0c-dacfe4894fc8" alt="Manette_Aimant" width="300"/>
 
 ---
-![Aimant]()
 
 
 ✅ *Ce processus itératif de conception, de test et d’ajustement a permis de développer un holster magnétique robuste et adapté à un usage immersif en réalité virtuelle.*
