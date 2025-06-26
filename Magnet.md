@@ -64,7 +64,7 @@ Un troisième jeu d’aimants a été ajouté, ce qui a permis d’atteindre un 
 
 Tous les tests ont été réalisés avec des **aimants ronds** en néodyme.
 
-- **Dimensions** : _[À compléter, ex. : diamètre 8 mm, épaisseur 2 mm]_
+- **Dimensions** : diamètre 6 mm, épaisseur 1.6 mm]
 - 📷 _[Photo d’un aimant utilisé]_
 
 ---
