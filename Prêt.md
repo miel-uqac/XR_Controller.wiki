@@ -68,4 +68,3 @@ Tous les tests ont été réalisés avec des **aimants ronds** en néodyme.
 
 ---
 
-✅ *Ce processus itératif de conception, de test et d’ajustement a permis de développer un holster magnétique robuste et adapté à un usage immersif en réalité virtuelle.*
