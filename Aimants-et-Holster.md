@@ -19,7 +19,7 @@ L’expérience a permis de constater **l'absence de perturbation** dans les sig
 
 Un premier prototype du holster a été conçu avec **six aimants alignés verticalement**.
 
-📷 _[Insérer la photo du premier prototype]_
+<img src="https://github.com/user-attachments/assets/a5066fa8-d7a3-4e39-818c-062701d85367" alt="Backdoor_1" width="300"/>
 
 Pour insérer les aimants dans la pièce imprimée, une méthode par **chauffage local** a été testée : les aimants ont été portés à environ **300 °C à l’aide d’un fer à souder**, afin de ramollir le plastique au point de contact et faciliter l’insertion.
 
@@ -44,19 +44,20 @@ Des tests successifs ont été menés en modifiant la **profondeur des trous** d
 
 #### Prototype 1 : Ligne simple (6 aimants)
 
-📷 _[Photo du prototype avec une ligne de 6 aimants]_
+<img src="https://github.com/user-attachments/assets/a5066fa8-d7a3-4e39-818c-062701d85367" alt="Backdoor_1" width="300"/>
 
 Bien que la force magnétique fût suffisante pour maintenir la manette en position statique, ce design ne résistait pas aux **mouvements de rotation rapides**. En effet, la **répartition verticale** des aimants n’offrait qu’une **faible résistance latérale**, ce qui limitait la stabilité.
 
 #### Prototype 2 : Double ligne
 
-📷 _[Photo du prototype avec deux lignes d’aimants]_
+<img src="https://github.com/user-attachments/assets/a3e8adb3-08c9-42e8-a8ee-9d05db4b05bd" alt="Backdoor_2" width="300"/>
 
 Une deuxième ligne parallèle a été ajoutée pour augmenter la **surface d’adhérence** magnétique. Ce changement a permis une **meilleure tenue**, mais restait insuffisant lors de mouvements dynamiques.
 
 #### Prototype 3 : Triple ligne
 
-📷 _[Photo du prototype avec trois lignes d’aimants]_
+<img src="https://github.com/user-attachments/assets/595df53a-ca15-45db-90ed-d1160a39b433" alt="Manette_Aimant" width="300"/>
+
 
 Un troisième jeu d’aimants a été ajouté, ce qui a permis d’atteindre un **niveau de fixation satisfaisant**, y compris lors de mouvements rapides ou saccadés. Ce design a été retenu comme le plus **fiable et ergonomique**.
 
@@ -65,8 +66,11 @@ Un troisième jeu d’aimants a été ajouté, ce qui a permis d’atteindre un 
 Tous les tests ont été réalisés avec des **aimants ronds** en néodyme.
 
 - **Dimensions** : diamètre 6 mm, épaisseur 1.6 mm]
-- 📷 _[Photo d’un aimant utilisé]_
+
+<img src="https://github.com/user-attachments/assets/dfb0a514-339c-4635-ab0c-dacfe4894fc8" alt="Manette_Aimant" width="300"/>
 
 ---
+![Aimant]()
+
 
 ✅ *Ce processus itératif de conception, de test et d’ajustement a permis de développer un holster magnétique robuste et adapté à un usage immersif en réalité virtuelle.*
