@@ -8,7 +8,7 @@ L’objectif de ce projet était de concevoir un **holster imprimé en 3D pour l
 
 Avant d'intégrer les aimants dans le design, nous avons procédé à une **vérification de l’absence d’interférence électromagnétique** avec le matériel de la manette. Pour cela, plusieurs aimants ont été fixés directement sur la manette :
 
-![Manette_Aimant](https://github.com/user-attachments/assets/d2547b86-1e92-4bbd-97fd-82a4328922cc)
+<img src="https://github.com/user-attachments/assets/d2547b86-1e92-4bbd-97fd-82a4328922cc" alt="Manette_Aimant" width="300"/>
 
 
 L’expérience a permis de constater **l'absence de perturbation** dans les signaux et le comportement de la manette. Il a donc été validé que l’ajout d’aimants permanents autour de la manette ne compromet pas sa détection dans l’espace.
@@ -70,4 +70,3 @@ Tous les tests ont été réalisés avec des **aimants ronds** en néodyme.
 ---
 
 ✅ *Ce processus itératif de conception, de test et d’ajustement a permis de développer un holster magnétique robuste et adapté à un usage immersif en réalité virtuelle.*
-![Manette_Aimant](https://github.com/user-attachments/assets/ed7abaa3-0e6a-4838-9313-247b4440f41f)
