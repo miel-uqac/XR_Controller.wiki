@@ -23,6 +23,11 @@ Documente les **tests physiques** réalisés autour du maintien magnétique de l
 
 ---
 
+### 🧩 [Liste d'accessoires](./Liste-accessoires)
+Une présentation comparative d’accessoires existants pour les manettes Meta Quest 3 : clips de ceinture, poignées pistolet, sangles actives, accessoires de golf, etc.  
+Chaque accessoire est accompagné d’un lien d’achat, d’une image illustrative, et d’une brève description de son usage.
+
+---
 ### 🧭 [Pistes d’amélioration futures](./Ameliorations-futures)
 Propose des idées pour **améliorer** ou prolonger le projet.  
 - Utilisation d’aimants plus puissants ou plats  
